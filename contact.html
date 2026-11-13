@@ -1,96 +1,32 @@
 <!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <mead charset="utf-8">
-    <title>contact</title>
-</head>
-
-<body>
-
-    <header>
-        <h1>contactez-nous</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">accueil</a>
-        <a href="menu.html">menu</a>
-        <a href="contact.html">contact</a>
-    </nav>
-
-    <section>
-
-        <h2>formulair de commande</h2>
-
-        <form>
-
-            <label>nom :</label>
-            <input type="text" placeholder="votre nom">
-            <br><br>
-
-            <label>email :</label>
-            <input type="email"
-        placeholder="votre email">
-            <br><br>
-
-            <label>mot de passe :</label>
-            <input type="password">
-            <br><br>
-
-            <label>nombre de personnes :</label>
-            <input type="number">
-            <br><br>
-
-            <label>date :</label>
-            <input type="date">
-            <br><br>
-
-            <label>choisir un plat :</label>
-
-    </section>
-    <option>pizza</option>
-    <option>hamburger</option>
-    <option>sandwich</option>
-</select>
-
- <br><br>
-
- <label>services :</label>
- <br>
-
- <input type="checkbox">livresion
- <input type="checkbox">sur place 
-
- <br><br>
-
- <label>paiement:</label>
- <br>
- 
- <input type="radio" name="paiment">
- espéces
- <input type="radio" name="paiment">
- carte 
-
- <br><br>
-
- <label>message :</label>
- <br>
-
- <textarea rows="5" clos="40"
-           placeholder="votre message"></textarea>
-
-<br><br>
-
-
-<h2>notre email</h2>
-<a href="mailto:restaurant example.com">
-    envoyer un email
-</a>
-
-</section>
-<footer>
-    <p> 2026 restaurant chez nous</p>
-</footer>
-
-</body>
-</html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact / Réservation | Saveurs & Délices</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="entete"><h1>Contactez-nous / Réservez</h1><p>Nous serons heureux de vous accueillir</p></header>
+<nav class="navigation"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="services.html">Nos services</a><a href="produits.html">Notre carte</a><a href="contact.html">Contact / Réservation</a></nav>
+<main class="contenu"><form class="formulaire" action="#" method="post">
+<fieldset><legend>1 – Vos coordonnées</legend>
+<div class="champ"><label for="nom">Nom *</label><input id="nom" name="nom" type="text" required autofocus maxlength="50" placeholder="Votre nom"></div>
+<div class="champ"><label for="prenom">Prénom *</label><input id="prenom" name="prenom" type="text" required maxlength="50" placeholder="Votre prénom"></div>
+<div class="champ"><label for="naissance">Date de naissance</label><input id="naissance" name="naissance" type="date"></div>
+<div class="champ"><label for="email">Adresse email *</label><input id="email" name="email" type="email" required placeholder="exemple@email.com"></div>
+<div class="champ"><label for="site">Site web</label><input id="site" name="site" type="url" value="http://www." placeholder="https://monsite.com"></div>
+<div class="champ"><label for="secret">Code secret</label><input id="secret" name="secret" type="password" minlength="6" maxlength="20"></div>
+<div class="champ"><span class="libelle">Genre</span><div class="choix"><label><input type="radio" name="genre" value="Homme" checked> Homme</label><label><input type="radio" name="genre" value="Femme"> Femme</label></div></div>
+<div class="champ"><label for="pays">Pays</label><select id="pays" name="pays"><option>Tunisie</option><option>France</option><option>Algérie</option><option>Maroc</option><option>Autre</option></select></div>
+</fieldset>
+<fieldset><legend>2 – Informations complémentaires</legend>
+<div class="champ"><label for="telephone">Téléphone</label><input id="telephone" name="telephone" type="tel" pattern="[0-9]{8}" placeholder="12345678" title="Saisissez exactement 8 chiffres"></div>
+<div class="champ"><label for="adresse">Adresse postale</label><input id="adresse" name="adresse" type="text" placeholder="Votre adresse"></div>
+<div class="champ"><label for="codepostal">Code postal</label><input id="codepostal" name="codepostal" type="text" value="1000" maxlength="4"></div>
+<div class="champ"><label for="semestre">Semestre</label><select id="semestre" name="semestre"><option>S1</option><option>S2</option><option>S3</option><option>S4</option></select></div>
+<div class="champ"><label for="region">Région préférée</label><select id="region" name="region"><option>Tunis</option><option>Sousse</option><option>Sfax</option><option>Djerba</option><option>Tozeur</option></select></div>
+</fieldset>
+<fieldset><legend>3 – Goûts et centres d’intérêt</legend>
+<div class="champ"><span class="libelle">Centres d’intérêt</span><div class="choix choix-wrap"><label><input type="checkbox" name="interets" value="Cuisine" checked> Cuisine</label><label><input type="checkbox" name="interets" value="Desserts"> Desserts</label><label><input type="checkbox" name="interets" value="Plats végétariens"> Plats végétariens</label><label><input type="checkbox" name="interets" value="Événements"> Événements</label><label><input type="checkbox" name="interets" value="Nouveautés"> Nouveautés</label></div></div>
+<div class="champ"><label for="niveau">Votre intérêt pour la cuisine : <output id="niveau-valeur">50</output>/100</label><input id="niveau" name="niveau" type="range" min="0" max="100" step="10" value="50" oninput="document.getElementById('niveau-valeur').value=this.value"></div>
+<div class="champ"><label for="note">Note de satisfaction (1 à 10)</label><input id="note" name="note" type="number" min="1" max="10" step="1"></div>
+<div class="champ"><label for="message">Message / Commentaire</label><textarea id="message" name="message" rows="5" cols="40" placeholder="Indiquez votre demande ou les détails de votre réservation..."></textarea></div>
+</fieldset>
+<fieldset><legend>4 – Photo</legend><div class="champ"><label for="photo">Photo de profil</label><input id="photo" name="photo" type="file" accept="image/*"></div></fieldset>
+<div class="actions"><input type="submit" value="Envoyer"><input type="reset" value="Effacer"></div>
+</form><p class="centre"><a href="index.html">Retour à l’accueil</a></p></main>
+<footer class="pied"><p>© 2026 – Saveurs & Délices | Mini-projet pédagogique</p></footer></body></html>
